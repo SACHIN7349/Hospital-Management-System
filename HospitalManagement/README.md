@@ -129,4 +129,4 @@ HospitalManagement/
 - #ouput
 
 - [output1]{https://github.com/SACHIN7349/Hospital-Management-System/blob/master/op1.png?raw=true}
-- []{}
+- [output2]{https://github.com/SACHIN7349/Hospital-Management-System/blob/master/op2.png?raw=true}
