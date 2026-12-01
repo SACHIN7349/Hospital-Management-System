@@ -125,3 +125,8 @@ HospitalManagement/
 - Keep your MySQL password local; do not commit real credentials to GitHub.
 - Bootstrap is loaded from a CDN, so the browser needs internet access for styling.
 - The project has been assembled as a starter implementation. Run it in your environment and verify database credentials and Maven dependency downloads before your lab demonstration.
+
+- #ouput
+
+- []{}
+- []{}
