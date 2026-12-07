@@ -92,6 +92,8 @@ Use this body for POST and PUT requests:
 4. Use the report endpoints above to test filtering.
 5. Test invalid age values and a non-existing ID to see error responses.
 
+##Deploy Link
+https://hospital-management-system-production-fbb3e93e.up.railway.app/
 ## Project structure
 
 ```text
