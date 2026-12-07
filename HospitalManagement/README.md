@@ -129,5 +129,5 @@ HospitalManagement/
 - The project has been assembled as a starter implementation. Run it in your environment and verify database credentials and Maven dependency downloads before your lab demonstration.
 
 - #ouput
-
+https://github.com/SACHIN7349/Hospital-Management-System/blob/master/op1.png
 https://github.com/SACHIN7349/Hospital-Management-System/blob/master/op2.png
