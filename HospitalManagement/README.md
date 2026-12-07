@@ -93,7 +93,7 @@ Use this body for POST and PUT requests:
 5. Test invalid age values and a non-existing ID to see error responses.
 
 ##Deploy Link
-https://hospital-management-system-production-fbb3e93e.up.railway.app/
+https://hospital-management-system1-lo7m.onrender.com/
 ## Project structure
 
 ```text
